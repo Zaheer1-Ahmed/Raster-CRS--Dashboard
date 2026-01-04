@@ -1,0 +1,14 @@
+name: rasterdash
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - rasterio
+  - numpy
+  - matplotlib
+  - pillow
+  - folium
+  - streamlit
+  - pip
+  - pip:
+      - streamlit-folium

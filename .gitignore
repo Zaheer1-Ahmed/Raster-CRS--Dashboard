@@ -1,0 +1,59 @@
+# ----------------------------
+# Python cache / compiled
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ----------------------------
+# Environments
+# ----------------------------
+.venv/
+venv/
+env/
+ENV/
+.conda/
+conda-env/
+conda/
+Miniconda*/
+Anaconda*/
+
+# ----------------------------
+# Streamlit
+# ----------------------------
+.streamlit/secrets.toml
+
+# ----------------------------
+# IDEs / Editors
+# ----------------------------
+.vscode/
+.idea/
+*.iml
+
+# ----------------------------
+# OS files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Logs / caches
+# ----------------------------
+*.log
+*.tmp
+*.swp
+.cache/
+pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ----------------------------
+# GeoTIFF / data outputs (keep repo clean)
+# ----------------------------
+data/
+outputs/
+tmp/
+temp/
+*.tif
+*.tiff
+*.geotiff
